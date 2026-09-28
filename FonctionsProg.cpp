@@ -121,8 +121,8 @@ int EstimationCoutAbonnement()
 	}
 }
 
-/*
-void CalculCaisse()
+
+int CalculCaisse()
 {
 	//saisie des variables pour chaque valeur de piece et le total des pieces
 	float unCent;
@@ -139,6 +139,7 @@ void CalculCaisse()
 	float totalCent;
 	int totalEur;
 
+	cout << endl;
 
 	//affiche "nombre de pieces de 1c : "
 	//saisie du nombre de pieces de 1c
@@ -195,9 +196,11 @@ void CalculCaisse()
 
 	//affiche "Total du montant dans la caisse : ", total des pieces
 	cout << "\nTotal du montant dans la caisse : " << totalPieces << "€";
+
+	return (0);
 }
 
-
+/*
 void AffichageCaractere()
 {
 	//definit variable du caractere entré et le decimal
