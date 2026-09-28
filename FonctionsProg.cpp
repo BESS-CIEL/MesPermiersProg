@@ -263,7 +263,7 @@ int TailleVariables()
 
 }
 
-/*
+
 
 int JeuDevinettes()
 {
