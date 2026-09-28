@@ -29,7 +29,7 @@ int main()
 	6.  Jeu de devinette
 	7.  Triangle d’etoiles	*/
 	cout << "Choisissez votre programme" << endl;
-	cout << "1.  Estimation du coût d’un abonnement téléphonique" << endl << "2.  Calcul de caisse" << endl << "3.  Affichage d'un caractère et de son code ASCII" << endl << "4.  Table des codes ASCII" << endl << "5.  Taille des variables" << endl << "6.  Jeu de devinette" << endl << "7.  Triangle d’étoiles" << endl;
+	cout << "1.  Estimation du cout d’un abonnement telephonique" << endl << "2.  Calcul de caisse" << endl << "3.  Affichage d'un caractere et de son code ASCII" << endl << "4.  Table des codes ASCII" << endl << "5.  Taille des variables" << endl << "6.  Jeu de devinette" << endl << "7.  Triangle d’etoiles" << endl;
 	
 
 	// saisie du nombre
@@ -42,7 +42,7 @@ int main()
 	{
 	case 1: EstimationCoutAbonnement(); break;
 	case 2: CalculCaisse(); break;
-	// case 3: AffichageCaractere(); break;
+	case 3: AffichageCaractere(); break;
 	// case 4: TableCodesASCII(); break;
 	// case 5: TailleVariables(); break;
 	// case 6: JeuDevinettes(); break;

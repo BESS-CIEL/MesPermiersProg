@@ -200,8 +200,8 @@ int CalculCaisse()
 	return (0);
 }
 
-/*
-void AffichageCaractere()
+
+int AffichageCaractere()
 {
 	//definit variable du caractere entré et le decimal
 	char caractere;
@@ -218,11 +218,14 @@ void AffichageCaractere()
 
 	//affiche hexadecimal et decimal 
 	cout << "le code ASCII du caractere en decimal est " << dec << " et en hexadecimal " << hex << dec;
+
+	return(0);
 }
 
 
+/*
 
-void TableCodesASCII()
+int TableCodesASCII()
 {
 	// definit la variable de la valeur decimale de base pour le debut du tableau : i (32)
 	int i = 32;
@@ -241,7 +244,7 @@ void TableCodesASCII()
 }
 
 
-void TailleVariables()
+int TailleVariables()
 {
 	// affiche "char : ",taille 
 	cout << "char : " << sizeof(char);
@@ -257,7 +260,7 @@ void TailleVariables()
 }
 
 
-void JeuDevinettes()
+int JeuDevinettes()
 {
 	// cree variable int valeurLimite
 	int valeurLimite;
@@ -325,7 +328,7 @@ void JeuDevinettes()
 }
 
 
-/*void TriangleEtoiles()
+/*int TriangleEtoiles()
 {
 	// cree variables int nombre lignes = 1, taille du triangle 
 	int nbLignes = 0, tailleTriangle;
