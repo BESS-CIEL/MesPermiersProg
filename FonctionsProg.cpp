@@ -119,6 +119,7 @@ int EstimationCoutAbonnement()
 		}
 
 	}
+	return(EXIT_SUCCESS);
 }
 
 
@@ -197,7 +198,7 @@ int CalculCaisse()
 	//affiche "Total du montant dans la caisse : ", total des pieces
 	cout << "\nTotal du montant dans la caisse : " << totalPieces << "€";
 
-	return (0);
+	return (EXIT_SUCCESS);
 }
 
 
@@ -219,7 +220,7 @@ int AffichageCaractere()
 	//affiche hexadecimal et decimal 
 	cout << "le code ASCII du caractere en decimal est " << dec << " et en hexadecimal " << hex << dec;
 
-	return(0);
+	return(EXIT_SUCCESS);
 }
 
 
@@ -240,10 +241,10 @@ int TableCodesASCII()
 		i += 1;
 	} while (i <= 127);
 
-	return(0);
+	return(EXIT_SUCCESS);
 }
 
-/*
+
 
 int TailleVariables()
 {
@@ -258,8 +259,11 @@ int TailleVariables()
 	// affiche "double : ",taille
 	cout << "\ndouble : " << sizeof(double);
 
+	return(EXIT_SUCCESS);
+
 }
 
+/*
 
 int JeuDevinettes()
 {
@@ -326,6 +330,7 @@ int JeuDevinettes()
 	cout << endl << "le nombre est correct ";
 	cout << "nombre de coups joues : " << nbCoups;
 
+	return(EXIT_SUCCESS);
 }
 
 
@@ -353,6 +358,7 @@ int JeuDevinettes()
 		cout << endl;
 	}	
 
+	return(EXIT_SUCCESS);
   
 }
 
