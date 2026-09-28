@@ -223,7 +223,6 @@ int AffichageCaractere()
 }
 
 
-/*
 
 int TableCodesASCII()
 {
@@ -241,8 +240,10 @@ int TableCodesASCII()
 		i += 1;
 	} while (i <= 127);
 
+	return(0);
 }
 
+/*
 
 int TailleVariables()
 {

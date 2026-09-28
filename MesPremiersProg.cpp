@@ -43,7 +43,7 @@ int main()
 	case 1: EstimationCoutAbonnement(); break;
 	case 2: CalculCaisse(); break;
 	case 3: AffichageCaractere(); break;
-	// case 4: TableCodesASCII(); break;
+	case 4: TableCodesASCII(); break;
 	// case 5: TailleVariables(); break;
 	// case 6: JeuDevinettes(); break;
 	// case 7: TriangleEtoiles(); break;
