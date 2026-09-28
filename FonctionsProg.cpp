@@ -334,7 +334,7 @@ int JeuDevinettes()
 }
 
 
-/*int TriangleEtoiles()
+int TriangleEtoiles()
 {
 	// cree variables int nombre lignes = 1, taille du triangle 
 	int nbLignes = 0, tailleTriangle;
@@ -348,7 +348,7 @@ int JeuDevinettes()
 	// boucle pendant nombre de nombre de lignes + 1:
 	for (nbLignes = 0; nbLignes < tailleTriangle; nbLignes++)
 	{
-		for (; ; )
+		for (int i = 0 ; i <= nbLignes ; i++ )
 		{
 			// affiche nombre de lignes  x "*"
 			cout << "*";
@@ -362,4 +362,3 @@ int JeuDevinettes()
   
 }
 
-*/

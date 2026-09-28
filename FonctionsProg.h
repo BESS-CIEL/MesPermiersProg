@@ -25,6 +25,9 @@ int TailleVariables();
 int JeuDevinettes();
 
 
+int TriangleEtoiles();
+
+
 //void TriangleEtoiles();
 
 
