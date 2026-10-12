@@ -23,7 +23,7 @@ using namespace std;
 
 
 
-int EstimationCoutAbonnement()
+void EstimationCoutAbonnement()
 {
 	// Déclaration et initialisation des constantes (tarifs forfait) 
 	int forfaitA = 2;
@@ -119,11 +119,11 @@ int EstimationCoutAbonnement()
 		}
 
 	}
-	return(EXIT_SUCCESS);
+	return;
 }
 
 
-int CalculCaisse()
+void CalculCaisse()
 {
 	//saisie des variables pour chaque valeur de piece et le total des pieces
 	float unCent;
@@ -198,11 +198,11 @@ int CalculCaisse()
 	//affiche "Total du montant dans la caisse : ", total des pieces
 	cout << "\nTotal du montant dans la caisse : " << totalPieces << "€";
 
-	return (EXIT_SUCCESS);
+	return;
 }
 
 
-int AffichageCaractere()
+void AffichageCaractere()
 {
 	//definit variable du caractere entré et le decimal
 	char caractere;
@@ -220,12 +220,12 @@ int AffichageCaractere()
 	//affiche hexadecimal et decimal 
 	cout << "le code ASCII du caractere en decimal est " << dec << " et en hexadecimal " << hex << dec;
 
-	return(EXIT_SUCCESS);
+	return;
 }
 
 
 
-int TableCodesASCII()
+void TableCodesASCII()
 {
 	// definit la variable de la valeur decimale de base pour le debut du tableau : i (32)
 	int i = 32;
@@ -241,12 +241,12 @@ int TableCodesASCII()
 		i += 1;
 	} while (i <= 127);
 
-	return(EXIT_SUCCESS);
+	return;
 }
 
 
 
-int TailleVariables()
+void TailleVariables()
 {
 	// affiche "char : ",taille 
 	cout << "char : " << sizeof(char);
@@ -259,13 +259,13 @@ int TailleVariables()
 	// affiche "double : ",taille
 	cout << "\ndouble : " << sizeof(double);
 
-	return(EXIT_SUCCESS);
+	return;
 
 }
 
 
 
-int JeuDevinettes()
+void JeuDevinettes()
 {
 	// cree variable int valeurLimite
 	int valeurLimite;
@@ -330,11 +330,11 @@ int JeuDevinettes()
 	cout << endl << "le nombre est correct ";
 	cout << "nombre de coups joues : " << nbCoups;
 
-	return(EXIT_SUCCESS);
+	return;
 }
 
 
-int TriangleEtoiles()
+void TriangleEtoiles()
 {
 	// cree variables int nombre lignes = 1, taille du triangle 
 	int nbLignes = 0, tailleTriangle;
@@ -358,7 +358,14 @@ int TriangleEtoiles()
 		cout << endl;
 	}	
 
-	return(EXIT_SUCCESS);
+	return;
   
 }
 
+int VerifValeursSaisies(int vMax, int vMin)
+{
+	int valeur;
+	cin >> valeur;
+	
+	return(valeur);
+}
